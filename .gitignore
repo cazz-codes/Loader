@@ -1,0 +1,23 @@
+# ============================================================================
+# cazz - Redefine Loader | .gitignore
+# ============================================================================
+
+tools/keys/private_key.xml
+tools/keys/public_key_blob.h
+.vs/
+x64/
+example/x64/
+*.obj
+*.pdb
+*.exe
+*.dll
+*.rar
+*.suo
+*.vsidx
+*.db
+*.ipch
+*.log
+*.tlog
+*.recipe
+*.iobj
+*.ipdb
